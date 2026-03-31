@@ -74,7 +74,7 @@ export default function Hero() {
                 ISMAIL BENHSAIN
               </h2>
               <p className="text-lg md:text-xl font-semibold bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent">
-                CEO & Founder
+                Founder & Developer Full Stack
               </p>
             </motion.div>
           </motion.div>
